@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="body">
+        <div class="game">
+            <div class="head">
+                <h1>Guess the Number</h1>
+                <span>I have selected a number between <span class="num1">1 </span>and <span class="num1">100</span>. Can
+                    you
+                    guess it?</span>
+            </div>
+
+            <div class="main">
+
+                <p>Enter Your guess</p>
+                <div>
+                    <input class="btn" type="number" placeholder="Enter a number between 1 and 100">
+                    <button class=" guess_btn">Guess</button>
+                </div>
+
+            </div>
+
+            <div class="game-status-title">
+                <div class="line"></div>
+                <h2 id="status">Game Status</h2>
+                <div class="line"></div>
+
+            </div>
+
+            <div class="status">
+                <button class="msg">
+                    <p id="tell">Make a guess to start the game!</p>
+                    <p>I have selected a number.Good luck!</p>
+                </button>
+            </div>
+
+            <div class="btns">
+                <button class="scorebtn btn1">
+                    <p class="heading score">Score</p>
+                    <p class="num score" id="Score_count">100</p>
+                    <p>(100-guesses)</p>
+                </button>
+                <button class="scorebtn btn2">
+                    <p class="heading guess">Guesses</p>
+                    <p  class="num guess" id="guess_count">0</p>
+                    <p>(Number of attempts)</p>
+                </button>
+                <button class="scorebtn btn3">
+                    <p class="heading range">Range</p>
+                    <p class="num range">1-100</p>
+                    <p>(inclusive)</p>
+                </button>
+                <button class="scorebtn btn4">
+                    <p class="heading best">Best Score</p>
+                    <p class="num best">100</p>
+                    <p>(keep trying)</p>
+
+                </button>
+            </div>
+            <button class="again">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
